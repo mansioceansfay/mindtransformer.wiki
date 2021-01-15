@@ -1,0 +1,4 @@
+Er. Pankaj Kumar, is a dynamic motivational speaker with an empathetic, passionate, blunt, succinct, inspiring and confident personality.
+Being a master of psychology and management, engineering graduate and an inspiring motivational speaker, PR has conducted more than 600 National & International trainings in Corporate, Educational Institutes and Government Organizations and is a renowned PAN India trainer for Australian NGO MINDFULLYMAD, ‘FOY’, and IASSCOM.
+
+Moreover, he is a Sr. Trainer in Asia’s biggest Training center and International trainer for CTO (Commonwealth countries training) at Botswana, Ghana, Dubai and the Asia Pacific. His extensive research on MBT and learning for the past 19 years has proven to be a boon for around 15500 trainees in various fields as Transformers of NLP, Mindfulness, EI, Life skills, Leadership excellence etc.
